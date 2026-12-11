@@ -16,7 +16,7 @@ Belo Horizonte, Brazil · open to remote work · English C1 ([EF SET](https://ce
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## What I do
+## Focus areas
 
 **Secure pipelines (CI/CD)**
 - Security pipeline in Azure DevOps, designed to cover everything from code to environment: SonarCloud (SAST) with a quality gate blocking the pull request, Trivy (SCA, containers, Kubernetes, Dockerfile and IaC), Gitleaks (secrets) and DAST (OWASP ZAP)
@@ -40,7 +40,7 @@ Belo Horizonte, Brazil · open to remote work · English C1 ([EF SET](https://ce
 
 ## Experience
 
-- **Direcional Engenharia**, construction company listed on the Brazilian stock exchange (B3) - DevOps Engineer, DevSecOps focus · Aug 2026 - present
+- **Construction company listed on the Brazilian stock exchange (B3)** - DevOps Engineer, DevSecOps focus · Aug 2026 - present
 - **ZowTi** - DevOps SecOps & Infrastructure Engineer · Apr 2024 - Jul 2026: DevSecOps, development and infrastructure for HoraAmiga, a European social platform for elderly care incubated by Human Power Hub (Portugal 2030) and GDPR compliant, and end-to-end systems for clients in Brazil and the USA
 
 ## Featured repositories
